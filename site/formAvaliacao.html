@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>avaliacoes</title>
+	<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+	<header class="header"> <!-- topo do site, igual em todas as páginas -->
+		<nav> <!-- menu -->
+			<ul class="navLinks"> <!-- lista de links -->
+				<li><a href="index.html">quadros</a></li> <!-- a página onde a pessoa está fica com a classe ativo -->
+				<li><a href="cadastros.html" class="ativo">cadastros</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<h1 class="titulo-principal">Avaliações</h1>
+
+	<div class="containerForm">
+		<form class="formCard" id="formCrud">
+			<div class="formDupla">
+				<label for="idquadro">quadro:</label>
+				<select id="idquadro" required></select>
+			</div>
+			<div class="formDupla">
+				<label for="idusuario">usuário:</label>
+				<select id="idusuario" required></select>
+			</div>
+			<div class="formDupla">
+				<label for="nota">nota (0 a 10):</label>
+				<input type="number" id="nota" placeholder="ex. 9" min="0" max="10" required>
+			</div>
+			<div class="formDupla">
+				<label for="comentario">comentário:</label>
+				<textarea id="comentario" placeholder="ex. adorei as cores!" maxlength="255" required></textarea>
+			</div>
+			<p class="aviso" id="aviso"></p>
+			<input class="btSubmit" type="submit" id="btSalvar" value="criar">
+			<button class="btCancelar" type="button" id="btCancelar" hidden>cancelar</button>
+		</form>
+	</div>
+
+	<div class="containerTabela">
+		<table class="tabelaCrud">
+			<thead>
+				<tr>
+					<th>quadro</th>
+					<th>usuário</th>
+					<th>nota</th>
+					<th>comentário</th>
+					<th></th>
+				</tr>
+			</thead>
+			<tbody id="corpoTabela"></tbody>
+		</table>
+	</div>
+
+	<script src="crud.js"></script>
+	<script src="crudAvaliacao.js"></script>
+</body>
+</html>

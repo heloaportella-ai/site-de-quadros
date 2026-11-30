@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>artistas</title>
+	<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+	<header class="header"> <!-- topo do site, igual em todas as páginas -->
+		<nav> <!-- menu -->
+			<ul class="navLinks"> <!-- lista de links -->
+				<li><a href="index.html">quadros</a></li> <!-- a página onde a pessoa está fica com a classe ativo -->
+				<li><a href="cadastros.html" class="ativo">cadastros</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<h1 class="titulo-principal">Artistas</h1>
+
+	<div class="containerForm">
+		<form class="formCard" id="formCrud">
+			<div class="formDupla">
+				<label for="nome">nome do artista:</label>
+				<input type="text" id="nome" placeholder="ex. vincent van gogh" maxlength="100" required>
+			</div>
+			<div class="formDupla">
+				<label for="historia">história do artista:</label>
+				<textarea id="historia" placeholder="ex. pintor holandês..." maxlength="500" required></textarea>
+			</div>
+			<p class="aviso" id="aviso"></p>
+			<input class="btSubmit" type="submit" id="btSalvar" value="criar">
+			<button class="btCancelar" type="button" id="btCancelar" hidden>cancelar</button>
+		</form>
+	</div>
+
+	<div class="containerTabela">
+		<table class="tabelaCrud">
+			<thead>
+				<tr>
+					<th>nome</th>
+					<th>história</th>
+					<th></th>
+				</tr>
+			</thead>
+			<tbody id="corpoTabela"></tbody>
+		</table>
+	</div>
+
+	<script src="crud.js"></script>
+	<script src="crudArtista.js"></script>
+</body>
+</html>

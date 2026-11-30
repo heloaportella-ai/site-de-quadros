@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>quadros</title>
+	<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+	<header class="header"> <!-- topo do site, igual em todas as páginas -->
+		<nav> <!-- menu -->
+			<ul class="navLinks"> <!-- lista de links -->
+				<li><a href="index.html">quadros</a></li> <!-- a página onde a pessoa está fica com a classe ativo -->
+				<li><a href="cadastros.html" class="ativo">cadastros</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<h1 class="titulo-principal">Quadros</h1>
+
+	<div class="containerForm">
+		<form class="formCard" id="formCrud"> <!-- o formulário! o id formCrud é usado pelo crud.js -->
+			<div class="formDupla">
+				<label for="titulo">título do quadro:</label>
+				<input type="text" id="titulo" placeholder="ex. batman" maxlength="100" required>
+			</div>
+			<div class="formDupla">
+				<label for="descricao">descrição do quadro:</label>
+				<textarea id="descricao" placeholder="ex. uma pintura do batman com a paisagem de gotham city" maxlength="255" required></textarea>
+			</div>
+			<div class="formDupla">
+				<label for="imagem">imagem (caminho ou link):</label>
+				<input type="text" id="imagem" placeholder="ex. imagens/batman.png" maxlength="150" required>
+			</div>
+			<div class="formDupla">
+				<label for="descImagem">descrição da imagem (texto alternativo):</label>
+				<input type="text" id="descImagem" placeholder="ex. pintura do batman em gotham city" maxlength="100" required>
+			</div>
+			<div class="formDupla">
+				<label for="idartista">artista:</label>
+				<select id="idartista" required></select>
+			</div>
+			<div class="formDupla">
+				<label for="idcategoria">categoria:</label>
+				<select id="idcategoria" required></select>
+			</div>
+			<p class="aviso" id="aviso"></p> <!-- mostra mensagens de erro (o crud.js escreve aqui) -->
+			<input class="btSubmit" type="submit" id="btSalvar" value="criar">
+			<button class="btCancelar" type="button" id="btCancelar" hidden>cancelar</button> <!-- só aparece quando está editando -->
+		</form>
+	</div>
+
+	<div class="containerTabela"> <!-- a tabela com os registros, o crud.js preenche o tbody -->
+		<table class="tabelaCrud">
+			<thead>
+				<tr>
+					<th>título</th>
+					<th>artista</th>
+					<th>categoria</th>
+					<th>descrição</th>
+					<th></th>
+				</tr>
+			</thead>
+			<tbody id="corpoTabela"></tbody>
+		</table>
+	</div>
+
+	<script src="crud.js"></script> <!-- crud.js: o motor, igual em todos os formulários -->
+	<script src="crudQuadro.js"></script> <!-- configuração só desse formulário -->
+</body>
+</html>

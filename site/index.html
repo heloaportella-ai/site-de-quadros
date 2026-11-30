@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+<html lang="pt-br">
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title> Quadros </title> 
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body> 
+
+    <header class="header"> <!-- novo! topo do site, igual em todas as páginas -->
+        <nav>
+            <ul class="navLinks">
+                <li><a href="index.html" class="ativo">quadros</a></li> <!-- a página onde a pessoa está fica com a classe ativo -->
+                <li><a href="cadastros.html">cadastros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1 class="titulo-principal">Quadros</h1>
+    
+        <div class = "todosCards">
+        
+        <div class = "card"> 
+            <div class = "texto">
+                <h3> Batman </h3>
+                <p> Uma pintura do batman com a paisagem de Gotham City </p>
+            </div>
+            <div class = "img">
+                <img src= "imagens/batman.png" alt="Pintura do Batman com a paisagem de Gotham City">
+        
+            </div>        
+        </div>
+
+        <div class = "card"> 
+            <div class = "texto">
+                <h3> Snoop: uma noite estrelada </h3>
+                <p> Uma versão do Snoop com a noite estrelada de van gogh </p>
+            </div>
+            <div class = "img">
+                <img src="imagens/snoop.png" alt="Snoop dentro da noite estrelada de Van Gogh">
+        
+            </div>        
+        </div>
+
+        <div class = "card"> 
+            <div class = "texto">
+                <h3> Homem Aranha </h3>
+                <p> Pintura do homem aranha em destaque com fundo preto, foi minha primeira pintura! </p>
+            </div>
+            <div class = "img">
+                <img src="imagens/homemaranha.png" alt="Pintura do Homem Aranha com fundo preto">
+        
+            </div>        
+        </div>
+    </div>
+
+    <!-- o script agora fica aqui no fim! se ficar no head ele roda antes dos cards existirem e dá erro -->
+    <script src="script4.js"></script>
+</body>
+</html>
